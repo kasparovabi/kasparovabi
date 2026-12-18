@@ -35,7 +35,7 @@ ids that belong where they are, such as pricing tables, recorded API responses i
 fixtures and SDK constants named after the model they hold.
 
 <!-- OZET:BASLA -->
-**Open source record.** 27 published security advisories with reporter credit and 48 fixes merged into other projects. Full list with links in [security-research](https://github.com/kasparovabi/security-research).
+**Open source record.** 28 published security advisories with reporter credit (1 with a CVE ID) and 48 fixes merged into other projects. Full list with links in [security-research](https://github.com/kasparovabi/security-research).
 <!-- OZET:BITIR -->
 
 ### Selected work
