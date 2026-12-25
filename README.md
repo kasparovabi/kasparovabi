@@ -34,7 +34,7 @@ and from August to October I replaced retired Claude model ids in skills and plu
 where a retired id returns an API error instead of falling back.
 
 <!-- OZET:BASLA -->
-**Open source record.** 30 published security advisories with reporter credit (2 with a CVE ID) and 53 fixes merged into other projects. Full list with links in [security-research](https://github.com/kasparovabi/security-research).
+**Open source record.** 30 published security advisories with reporter credit (2 with a CVE ID) and 54 fixes merged into other projects. Full list with links in [security-research](https://github.com/kasparovabi/security-research).
 <!-- OZET:BITIR -->
 
 ### Selected work
